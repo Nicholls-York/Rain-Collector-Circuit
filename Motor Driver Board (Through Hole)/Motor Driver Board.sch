@@ -702,7 +702,7 @@ U 1 1 658234C9
 P 6700 3950
 F 0 "U2" H 6700 5131 50  0000 C CNN
 F 1 "L293D" H 6700 5040 50  0000 C CNN
-F 2 "Package_DIP:DIP-16_W7.62mm" H 6950 3200 50  0001 L CNN
+F 2 "Package_DIP:DIP-16_W7.62mm_LongPads" H 6950 3200 50  0001 L CNN
 F 3 "http://www.ti.com/lit/ds/symlink/l293.pdf" H 6400 4650 50  0001 C CNN
 	1    6700 3950
 	1    0    0    -1  
