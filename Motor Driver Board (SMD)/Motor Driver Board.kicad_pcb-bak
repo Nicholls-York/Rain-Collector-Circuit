@@ -3,7 +3,7 @@
   (general
     (thickness 1.6)
     (drawings 23)
-    (tracks 151)
+    (tracks 152)
     (zones 0)
     (modules 20)
     (nets 16)
@@ -34,7 +34,7 @@
   )
 
   (setup
-    (last_trace_width 0.75)
+    (last_trace_width 0.25)
     (user_trace_width 0.75)
     (trace_clearance 0.2)
     (zone_clearance 0.508)
@@ -1252,6 +1252,7 @@
   (segment (start 138.049 130.429) (end 137.3505 129.7305) (width 0.25) (layer F.Cu) (net 6))
   (segment (start 129.8575 128.4605) (end 131.05 128.4605) (width 0.25) (layer F.Cu) (net 6))
   (segment (start 129.159 129.159) (end 129.8575 128.4605) (width 0.25) (layer F.Cu) (net 6))
+  (segment (start 131.05 128.4605) (end 131.05 127.1905) (width 0.25) (layer F.Cu) (net 6))
   (segment (start 139.0015 128.4605) (end 139.065 128.524) (width 0.25) (layer F.Cu) (net 7))
   (segment (start 136 128.4605) (end 139.0015 128.4605) (width 0.25) (layer F.Cu) (net 7))
   (segment (start 139.065 145.415) (end 135.382 149.098) (width 0.25) (layer F.Cu) (net 7))
@@ -1297,7 +1298,7 @@
   (segment (start 125.73 121.158) (end 129.159 124.587) (width 0.25) (layer F.Cu) (net 12))
   (segment (start 125.73 96.393) (end 125.73 121.158) (width 0.25) (layer F.Cu) (net 12))
 
-  (zone (net 1) (net_name GND) (layer B.Cu) (tstamp 66E35985) (hatch edge 0.508)
+  (zone (net 1) (net_name GND) (layer B.Cu) (tstamp 66E3698F) (hatch edge 0.508)
     (connect_pads (clearance 0.508))
     (min_thickness 0.254)
     (fill yes (arc_segments 32) (thermal_gap 0.508) (thermal_bridge_width 0.508))

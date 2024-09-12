@@ -1,3 +1,13 @@
 EESchema-DOCLIB  Version 2.0
 #
+$CMP SN74LVC1G02DBVR-EV
+D Single NOR gate
+K TTL Nor
+$ENDCMP
+#
+$CMP SN74LVC1G04DBVR-EV
+D Inverter 
+K Inverter 
+$ENDCMP
+#
 #End Doc Library
